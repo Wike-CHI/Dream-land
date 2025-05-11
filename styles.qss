@@ -1,0 +1,127 @@
+QMainWindow {
+    background-color: #f5f5f5;
+}
+QTextEdit {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    font-family: 'Microsoft YaHei';
+    font-size: 28px;
+    color: black;
+}
+QLineEdit {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 8px;
+    font-family: 'Microsoft YaHei';
+    font-size: 28px;
+}
+QPushButton {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    font-family: 'Microsoft YaHei';
+    font-size: 28px;
+}
+QPushButton:hover {
+    background-color: #45a049;
+}
+QListWidget {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    font-family: 'Microsoft YaHei';
+    font-size: 16px; /* Adjusted font size */
+}
+
+/* Input Field Style */
+QLineEdit#inputField {
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+    padding: 10px;
+    font-family: 'Microsoft YaHei';
+    font-size: 14px;
+    background-color: #FFFFFF;
+}
+
+/* Send Button Style */
+QPushButton#sendButton {
+    background-color: #4CAF50; /* Green background */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-family: 'Microsoft YaHei';
+    font-size: 16px; /* Icon size */
+    min-width: 40px; /* Ensure button is wide enough for icon */
+}
+QPushButton#sendButton:hover {
+    background-color: #45a049;
+}
+
+/* Attachment Button Style */
+QPushButton#attachButton {
+    background-color: #F5F5F5;
+    color: #555555;
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-family: 'Microsoft YaHei';
+    font-size: 16px;
+}
+QPushButton#attachButton:hover {
+    background-color: #E0E0E0;
+}
+
+/* Deep Think Button Style */
+QPushButton#deepThinkButton {
+    background-color: #F5F5F5;
+    color: #555555;
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-family: 'Microsoft YaHei';
+    font-size: 14px;
+}
+QPushButton#deepThinkButton:hover {
+    background-color: #E0E0E0;
+}
+
+/* Skills Button Style */
+QPushButton#skillsButton {
+    background-color: #F5F5F5;
+    color: #555555;
+    border: 1px solid #E0E0E0;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-family: 'Microsoft YaHei';
+    font-size: 14px;
+}
+QPushButton#skillsButton:hover {
+    background-color: #E0E0E0;
+}
+
+/* General QPushButton styling - ensure it doesn't override specific buttons unless intended */
+QPushButton {
+    background-color: #E0E0E0; /* Default background for other buttons */
+    color: black;
+    border: 1px solid #CCCCCC;
+    border-radius: 5px;
+    padding: 10px;
+    font-family: 'Microsoft YaHei';
+    font-size: 14px; /* Default font size for other buttons */
+}
+QPushButton:hover {
+    background-color: #D0D0D0;
+}
+
+/* Ensure specific button styles take precedence */
+QPushButton#new_chat_button, QPushButton#delete_chat_button, QPushButton#delete_all_button {
+    /* Keep their specific styles from chatbot.py or define them here if preferred */
+    /* For example, if new_chat_button needs to be green: */
+    /* background-color: #4CAF50; color: white; font-size: 20px; font-weight: bold; */
+}
